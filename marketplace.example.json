@@ -1,0 +1,20 @@
+{
+  "name": "ezstat-local",
+  "interface": {
+    "displayName": "EzStat"
+  },
+  "plugins": [
+    {
+      "name": "ezstat",
+      "source": {
+        "source": "local",
+        "path": "./.codex/plugins/ezstat"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
