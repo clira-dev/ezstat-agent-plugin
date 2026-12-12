@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "mcpServers": {
+    "ezstat": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "ezstat-mcp-server@0.8.1"
+      ],
+      "description": "EzStat metrics tools (track, list, read, ask, alerts), run locally from the published npm package ezstat-mcp-server 0.8.1. Reads the user's EzStat API key from the EZSTAT_API_KEY environment variable.",
+      "timeout": 30000
+    }
+  }
+}

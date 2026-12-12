@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "name": "ezstat",
+  "displayName": "EzStat",
+  "version": "1.0.0",
+  "description": "Record counters and values from your app or agent, see how any number changes over time, ask plain-English questions about your metrics, and set webhook or Slack threshold alerts with EzStat, a simple hosted metrics API.",
+  "author": "EzStat",
+  "icon": "icon.png",
+  "category": "Code",
+  "exampleQueries": [
+    "Count every successful checkout in this app with EzStat",
+    "Show how signups changed over the last 7 days",
+    "Alert me on Slack when the errors counter goes above 50 in an hour"
+  ],
+  "apps": [],
+  "mcpServers": [
+    "ezstat.mcp.json"
+  ],
+  "skills": [
+    "skills/ezstat-metrics/SKILL.md"
+  ]
+}
