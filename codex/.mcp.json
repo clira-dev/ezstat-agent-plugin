@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ezstat": {
+      "url": "https://mcp.ezstat.dev",
+      "bearer_token_env_var": "EZSTAT_API_KEY"
+    }
+  }
+}

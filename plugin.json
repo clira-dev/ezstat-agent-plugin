@@ -1,11 +1,11 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ezstat",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Record counters and values, read stats, ask questions about your metrics, and set webhook or Slack alerts with EzStat, a simple hosted metrics API.",
   "author": {
     "name": "EzStat",
-    "email": "hello@ezstat.dev",
+    "email": "support@ezstat.dev",
     "url": "https://ezstat.dev/?ref=agent-plugin"
   },
   "homepage": "https://ezstat.dev/mcp?ref=agent-plugin",
@@ -26,7 +26,7 @@
     "com.openai": {
       "interface": {
         "displayName": "EzStat",
-        "shortDescription": "Record and read metrics, set alerts",
+        "shortDescription": "Track and read your metrics",
         "longDescription": "Record counters and values, read stats, ask questions about your metrics, and set webhook or Slack alerts with EzStat, a simple hosted metrics API. Drop-in StatHat/StatsD compatible; setup in minutes.",
         "developerName": "EzStat",
         "category": "Developer Tools",
@@ -43,7 +43,8 @@
         ],
         "brandColor": "#6366F1",
         "composerIcon": "./assets/logo.png",
-        "logo": "./assets/logo.png"
+        "logo": "./assets/logo.png",
+        "supportURL": "https://ezstat.dev/contact?ref=agent-plugin"
       }
     }
   }
